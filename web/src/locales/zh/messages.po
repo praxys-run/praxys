@@ -433,7 +433,7 @@ msgstr "<0>你已进入候补名单。</0> 有名额时，我们会通过 <1>{SU
 
 #: src/pages/Setup.tsx:706
 msgid "~{estimatedActivities} activities, ~{estimatedMinutes} min"
-msgstr "约 {estimatedActivities} 项活动，约 {estimatedMinutes} 分钟"
+msgstr "约{estimatedActivities}项活动，约{estimatedMinutes}分钟"
 
 #: src/components/HeatAdaptationPanel.tsx:194
 msgid "1 day ago"
@@ -504,7 +504,7 @@ msgstr "3 个月"
 
 #: src/components/charts/CpTrendChart.tsx:53
 msgid "3M"
-msgstr "3月"
+msgstr "3个月"
 
 #: src/components/UpcomingPlanCard.tsx:176
 msgid "4 wk"
@@ -543,7 +543,7 @@ msgstr "6 个月"
 
 #: src/components/charts/CpTrendChart.tsx:54
 msgid "6M"
-msgstr "6月"
+msgstr "6个月"
 
 #: src/pages/admin/AdminOps.tsx:215
 msgid "7 days"
@@ -651,7 +651,7 @@ msgstr "单次活动对结果的影响过大。"
 
 #: src/pages/LabsEnvironment.tsx:87
 msgid "A Stryd-aligned Critical Power value is required for this experiment."
-msgstr "此实验需要与 Stryd 数据一致的临界功率值。"
+msgstr "此实验需要与 Stryd 数据匹配的阈值功率值。"
 
 #: src/components/PlanStart.tsx:1201
 msgid "A successor proposal is ready. The earlier proposal is preserved as superseded."
@@ -704,7 +704,7 @@ msgstr "绝对跑步功率（瓦）。"
 
 #: src/components/PlanStart.tsx:2104
 msgid "Accepted road 10K plan-generation policy"
-msgstr "已接受的公路 10 公里计划生成政策"
+msgstr "已采纳的公路10公里训练计划生成策略"
 
 #: src/components/GoalBaselinePanel.tsx:124
 msgid "Accepted surface or protocol"
@@ -942,7 +942,7 @@ msgstr "补充汇总（<0>{count}</0> 项）"
 
 #: src/pages/admin/AdminOps.tsx:1548
 msgid "Adjudicated"
-msgstr "已人工判定"
+msgstr "已判定"
 
 #: src/components/SignalHero.tsx:23
 #: src/pages/Today.tsx:83
@@ -1334,7 +1334,7 @@ msgstr "ATL（近期负荷）"
 
 #: src/pages/LabsEnvironment.tsx:284
 msgid "Attempt"
-msgstr "尝试"
+msgstr "尝试次数"
 
 #: src/pages/admin/AdminOps.tsx:1752
 msgid "attempts"
@@ -1675,7 +1675,7 @@ msgstr "面向全产品沟通的双语公告横幅。"
 #: src/pages/admin/AdminCommunications.tsx:176
 #: src/pages/admin/AdminCommunications.tsx:189
 msgid "Body (optional)"
-msgstr "正文（可选）"
+msgstr "正文（选填）"
 
 #: src/pages/LabsEnvironment.tsx:1283
 msgid "Bootstrap interval"
@@ -1735,7 +1735,7 @@ msgstr "适应中"
 
 #: src/pages/Goal.tsx:190
 msgid "Building toward {distLabel}. Current {abbrev} <0>{currentStr}{unit}</0>, need <1>{targetStr}{unit}</1>."
-msgstr "正在追求 {distLabel}。当前 {abbrev} <0>{currentStr}{unit}</0>，目标 <1>{targetStr}{unit}</1>。"
+msgstr "正在为{distLabel}做准备。当前{abbrev}为<0>{currentStr}{unit}</0>，需达到<1>{targetStr}{unit}</1>。"
 
 #. placeholder {0}: formatTime(rc.target_time_sec!)
 #: src/pages/Goal.tsx:182
@@ -2288,7 +2288,7 @@ msgstr "公告"
 
 #: src/components/trail-course-review/copy.tsx:458
 msgid "Comparable Trail, ascent, or footing history is insufficient."
-msgstr "可比的越野、爬升或路面训练历史不足。"
+msgstr "类似的越野、爬升或路面训练经历不足。"
 
 #: src/pages/LabsEnvironment.tsx:590
 msgid "Comparable-power activity support"
@@ -2568,7 +2568,7 @@ msgstr "授权凭据：无授权记录"
 
 #: src/pages/LabsEnvironment.tsx:957
 msgid "Consent text version"
-msgstr "同意文本版本"
+msgstr "同意说明版本"
 
 #: src/components/ManagedPlanSettingsCard.tsx:623
 msgid "Conservative adjustments on"
@@ -2979,7 +2979,7 @@ msgstr "赛道核对已保存。请按当前版本逐节确认。"
 
 #: src/components/trail-course-review/copy.tsx:462
 msgid "Course-specific work cannot be bounded from observed experience."
-msgstr "无法依据已观察经历约束赛道专项训练。"
+msgstr "无法根据已有训练经历确定赛道专项训练的范围。"
 
 #: src/components/ActivityDFA.tsx:281
 msgid "Coverage describes which data could be analysed, not measurement accuracy."
@@ -3783,7 +3783,7 @@ msgstr "下坡（−10% 至低于 −3%）"
 
 #: src/components/trail-course-review/copy.tsx:474
 msgid "Downhill work cannot be bounded from observed history."
-msgstr "无法依据已观察历史约束下坡训练。"
+msgstr "无法根据已有训练记录确定下坡训练的范围。"
 
 #: src/pages/Settings.tsx:1581
 msgid "Download a JSON copy of your activities, recovery, fitness, plans, and settings. Platform credentials are never included."
@@ -4125,7 +4125,7 @@ msgstr "耐力"
 
 #: src/pages/LabsEnvironment.tsx:90
 msgid "Enough activities exist overall, but the required environment, power, and heart-rate data do not overlap on enough of the same runs."
-msgstr "活动总数足够，但环境、功率和心率数据没有在足够多的同一批跑步中同时出现。"
+msgstr "活动总数足够，但同时具备所需环境、功率和心率数据的跑步活动数量不足。"
 
 #: src/pages/LabsEnvironment.tsx:399
 msgid "Enough source data to attempt the experiment"
@@ -5159,7 +5159,7 @@ msgstr "覆盖度高"
 
 #: src/components/RecoveryPanel.tsx:176
 msgid "High variability"
-msgstr "变异性偏高"
+msgstr "波动较大"
 
 #: src/components/ActivityCard.tsx:25
 #: src/components/UpcomingPlanCard.tsx:569
@@ -5436,7 +5436,7 @@ msgstr "我确认本人已满 18 岁，且这不是医疗或重返运动计划�
 
 #: src/pages/LabsEnvironment.tsx:919
 msgid "I confirm that I am 18 or older. Praxys records this attestation, not my birth date."
-msgstr "确认已满 18 周岁。Praxys 仅记录此声明，不收集出生日期。"
+msgstr "确认已满 18 周岁。Praxys 仅记录这项声明，不记录出生日期。"
 
 #: src/components/trail-course-review/copy.tsx:107
 msgid "I confirm the goal is race performance."
@@ -5448,7 +5448,7 @@ msgstr "目前不确定"
 
 #: src/pages/LabsEnvironment.tsx:922
 msgid "I understand the purpose, limits, storage, and withdrawal terms above and choose to participate in this experiment."
-msgstr "已了解上述实验目的、限制、存储和退出条款，并自愿参加此实验。"
+msgstr "已了解上述实验目的、局限、数据存储方式和退出条款，并自愿参加本实验。"
 
 #: src/components/TodayDecisionCheck.tsx:25
 msgid "I'm not training today"
@@ -5677,7 +5677,7 @@ msgstr "已创建 GitHub Issue"
 
 #: src/components/trail-course-review/copy.tsx:417
 msgid "It is outside the non-ultra, one-day policy."
-msgstr "它超出非超长距离单日策略范围。"
+msgstr "超出策略适用范围：仅适用于非超长距离的单日赛事。"
 
 #: src/components/PersonalContextPanel.tsx:1367
 msgid "It stays in your private history until its purge date, but cannot influence a new assessment."
@@ -6047,7 +6047,7 @@ msgstr "链接文本（可选）"
 
 #: src/pages/admin/AdminCommunications.tsx:208
 msgid "Link URL (optional)"
-msgstr "链接地址（可选）"
+msgstr "链接地址（选填）"
 
 #: src/pages/Settings.tsx:849
 msgid "Link your training devices and services"
@@ -6191,7 +6191,7 @@ msgstr "长期负荷、近期负荷及两者随时间变化的模型平衡。"
 
 #: src/components/charts/FormSparkline.tsx:26
 msgid "Long-term modeled load is above recent modeled load."
-msgstr "长期模型负荷高于近期模型负荷。"
+msgstr "按模型估算，长期训练负荷高于近期训练负荷。"
 
 #: src/components/trail-course-review/copy.tsx:152
 msgid "Longest gap between aid stations"
@@ -6722,7 +6722,7 @@ msgstr "多日赛事"
 #. placeholder {0}: primaryPrompt?.category
 #: src/pages/Setup.tsx:1119
 msgid "Multiple platforms provide <0>{0}</0> data. Which should be the primary source?"
-msgstr "多个平台都提供 <0>{0}</0> 数据。要将哪个设为主要来源？"
+msgstr "多个平台都有<0>{0}</0>数据，要将哪个设为主要数据来源？"
 
 #: src/components/trail-course-review/copy.tsx:314
 msgid "My assumption"
@@ -6988,7 +6988,7 @@ msgstr "未触发 Azure 警报"
 
 #: src/pages/admin/AdminOps.tsx:1526
 msgid "No change class is promoted. Decisions and outcomes are being recorded while merge remains review-gated."
-msgstr "尚未将任何变更类别提升为免审类别。系统正在记录决策和结果，合并仍需审核。"
+msgstr "尚无变更类别获准自动合并。正在记录决策和结果，合并仍需审核。"
 
 #: src/pages/admin/AdminOps.tsx:1466
 msgid "No Coach votes were recorded in this window."
@@ -7428,7 +7428,7 @@ msgstr "当前时间窗口内无记录"
 
 #: src/pages/admin/AdminFeedback.tsx:232
 msgid "Not a bug"
-msgstr "不是缺陷"
+msgstr "不是程序错误"
 
 #: src/components/HeatAdaptationPanel.tsx:558
 #~ msgid "Not a current heat-risk assessment or medical clearance."
@@ -7500,7 +7500,7 @@ msgstr "逐搏间期的时间覆盖不足。"
 
 #: src/pages/Today.tsx:443
 msgid "not enough load history"
-msgstr "负荷历史不足"
+msgstr "历史训练负荷数据不足"
 
 #: src/components/ActivityDFA.tsx:154
 msgid "Not enough neighbouring beats to check quality."
@@ -7836,7 +7836,7 @@ msgstr "创建、更新、解决和删除公共状态页上显示的事件。"
 
 #: src/pages/admin/AdminIncidents.tsx:174
 msgid "Opening update message (optional)"
-msgstr "初始更新信息（可选）"
+msgstr "首次更新内容（选填）"
 
 #. placeholder {0}: item.operation
 #: src/pages/admin/AdminOps.tsx:1165
@@ -8747,7 +8747,7 @@ msgstr "Praxys 将分析符合条件的历史跑步，观察在可比的 Stryd �
 
 #: src/pages/LabsEnvironment.tsx:1380
 msgid "Praxys will immediately delete your Labs consent and derived aggregate result. Your underlying account activities are not deleted."
-msgstr "Praxys 将立即删除 Labs 同意记录和派生汇总结果，但不会删除账号中的原始活动。"
+msgstr "Praxys 将立即删除 Labs 同意记录和计算得出的汇总结果，但不会删除账号中的原始活动。"
 
 #: src/components/trail-course-review/copy.tsx:510
 msgid "Praxys will not compress, stack, or substitute sessions."
@@ -9109,7 +9109,7 @@ msgstr "发布状态未知"
 
 #: src/pages/admin/AdminCommunications.tsx:228
 msgid "Publish a banner above to communicate maintenance windows, launches, or onboarding news."
-msgstr "在上方发布横幅，用于通知维护窗口、功能上线或接入消息。"
+msgstr "在上方发布横幅公告，告知维护时段、上线动态或新用户入门相关消息。"
 
 #: src/components/FeedbackDialog.tsx:269
 #~ msgid "Publish a scrubbed text summary to Praxys’s external issue tracker"
@@ -9469,7 +9469,7 @@ msgstr "近期下降训练"
 
 #: src/components/trail-course-review/copy.tsx:470
 msgid "Recent descent exposure is insufficient."
-msgstr "近期下降训练经历不足。"
+msgstr "近期下坡训练经历不足。"
 
 #: src/components/HeatAdaptationPanel.tsx:523
 #~ msgid "Recent evidence"
@@ -9526,19 +9526,19 @@ msgstr "近期模型负荷高于长期模型负荷。"
 
 #: src/components/charts/FormSparkline.tsx:28
 msgid "Recent modeled load is moderately above long-term modeled load."
-msgstr "近期模型负荷适度高于长期模型负荷。"
+msgstr "按模型估算，近期训练负荷高于长期训练负荷，差距适中。"
 
 #: src/components/charts/FormSparkline.tsx:29
 msgid "Recent modeled load is slightly above long-term modeled load."
-msgstr "近期模型负荷略高于长期模型负荷。"
+msgstr "按模型估算，近期训练负荷略高于长期训练负荷。"
 
 #: src/components/charts/FormSparkline.tsx:31
 msgid "Recent modeled load is substantially above long-term modeled load."
-msgstr "近期模型负荷明显高于长期模型负荷。"
+msgstr "按模型估算，近期训练负荷明显高于长期训练负荷。"
 
 #: src/components/charts/FormSparkline.tsx:32
 msgid "Recent modeled load is substantially below long-term modeled load."
-msgstr "近期模型负荷明显低于长期模型负荷。"
+msgstr "按模型估算，近期训练负荷明显低于长期训练负荷。"
 
 #: src/components/HeatAdaptationPanel.tsx:336
 #~ msgid "Recent qualifying training range"
@@ -9550,7 +9550,7 @@ msgstr "近期跑步连续性"
 
 #: src/components/trail-course-review/copy.tsx:446
 msgid "Recent running continuity is below the accepted history gate."
-msgstr "近期跑步连续性未达到已接受的历史门槛。"
+msgstr "近期跑步的持续性未达到认可的训练历史要求。"
 
 #: src/components/HeatAdaptationPanel.tsx:181
 msgid "Recent training clears the Building threshold but remains below the conservative Likely adapted stage."
@@ -9610,11 +9610,11 @@ msgstr "重新计算"
 #: src/pages/LabsEnvironment.tsx:309
 #: src/pages/LabsEnvironment.tsx:321
 msgid "Recompute available again"
-msgstr "可再次重新计算"
+msgstr "可再次重新计算的时间"
 
 #: src/pages/LabsEnvironment.tsx:306
 msgid "Recompute cooling down"
-msgstr "重新计算冷却中"
+msgstr "重新计算处于冷却期"
 
 #: src/pages/LabsEnvironment.tsx:1003
 msgid "Recompute is cooling down. Try again after {availableAt}."
@@ -9793,7 +9793,7 @@ msgstr "恢复数据尚未同步，当前显示最近一次读数（{recoveryLat
 
 #: src/pages/Today.tsx:89
 msgid "Recovery data incomplete"
-msgstr "恢复数据待补齐"
+msgstr "恢复数据不完整"
 
 #: src/components/SignalHero.tsx:25
 #: src/pages/Today.tsx:85
@@ -9912,7 +9912,7 @@ msgstr "刷新失败，正在显示上次成功的快照。"
 #: src/components/PlanStart.tsx:1485
 #: src/components/PlanStart.tsx:2310
 msgid "Refresh plan context"
-msgstr "刷新计划上下文"
+msgstr "刷新计划相关信息"
 
 #: src/components/PlanStart.tsx:1265
 #~ msgid "Refresh proposal"
@@ -10005,7 +10005,7 @@ msgstr "相对湿度"
 
 #: src/pages/LabsEnvironment.tsx:85
 msgid "Relative humidity is missing from too many otherwise eligible activities."
-msgstr "其他条件合格的活动中，相对湿度缺失过多。"
+msgstr "其他条件符合要求的活动中，太多活动缺少相对湿度数据。"
 
 #: src/pages/LabsEnvironment.tsx:1259
 msgid "Relative modeled heart rate across your observed wet-bulb-proxy range, holding the fitted comparison at a common recorded-power reference."
@@ -10469,7 +10469,7 @@ msgstr "按段回看"
 
 #: src/components/trail-course-review/copy.tsx:466
 msgid "Review comparable experience"
-msgstr "查看可比训练经历"
+msgstr "查看类似训练经历"
 
 #: src/components/UpcomingPlanCard.tsx:426
 #: src/components/UpcomingPlanCard.tsx:440
@@ -10485,7 +10485,7 @@ msgstr "查看下发队列"
 
 #: src/components/trail-course-review/copy.tsx:478
 msgid "Review descent experience"
-msgstr "查看下降训练经历"
+msgstr "查看下坡训练经历"
 
 #: src/components/trail-course-review/copy.tsx:421
 msgid "Review event scope"
@@ -10738,7 +10738,7 @@ msgstr "滚动 1 / 7 / 30 天"
 
 #: src/pages/LabsEnvironment.tsx:318
 msgid "Rolling recompute limit reached"
-msgstr "已达到滚动重新计算上限"
+msgstr "滚动周期内的重新计算次数已达上限"
 
 #: src/components/GoalBaselinePanel.tsx:125
 msgid "Route or venue"
@@ -11645,7 +11645,7 @@ msgstr "陡上坡（10% 及以上）"
 
 #: src/components/WorkoutStructureEditor.tsx:623
 msgid "step"
-msgstr "步骤"
+msgstr "个步骤"
 
 #: src/components/WorkoutStructureEditor.tsx:1061
 #: src/components/WorkoutStructureEditor.tsx:1132
@@ -11670,7 +11670,7 @@ msgstr "步骤语义"
 
 #: src/components/WorkoutStructureEditor.tsx:624
 msgid "steps"
-msgstr "步骤"
+msgstr "个步骤"
 
 #: src/components/HeatAdaptationPanel.tsx:53
 msgid "Stop activity if heat-illness symptoms develop, and seek medical care."
@@ -12179,7 +12179,7 @@ msgstr "这类临时信息最长可生效 90 天。"
 
 #: src/pages/LabsEnvironment.tsx:263
 msgid "Temporary service issue; retry queued"
-msgstr "临时服务问题，已排队重试"
+msgstr "服务暂时异常，重试已加入队列"
 
 #: src/components/WorkoutStructureEditor.tsx:147
 msgid "termination"
@@ -12292,7 +12292,7 @@ msgstr "分析未能成功完成。"
 
 #: src/pages/LabsEnvironment.tsx:98
 msgid "The analysis worker could not complete the model after repeated infrastructure attempts."
-msgstr "多次基础设施尝试后，分析任务仍未能完成模型计算。"
+msgstr "后台服务多次重试后，分析任务仍未能完成模型计算。"
 
 #: src/components/WorkoutStructureEditor.tsx:1562
 msgid "The athlete ends this step when ready."
@@ -12304,11 +12304,11 @@ msgstr "通过手动记圈结束此步骤。"
 
 #: src/pages/LabsEnvironment.tsx:88
 msgid "The available Critical Power does not match the eligible Stryd power regime."
-msgstr "当前临界功率与符合条件的 Stryd 功率数据体系不匹配。"
+msgstr "现有阈值功率与符合条件的 Stryd 功率数据体系不匹配。"
 
 #: src/pages/LabsEnvironment.tsx:73
 msgid "The available history could not be analyzed as one complete snapshot."
-msgstr "现有历史数据无法作为一个完整快照进行分析。"
+msgstr "无法将现有历史数据作为完整快照分析。"
 
 #: src/pages/admin/AdminOps.tsx:356
 msgid "The Azure Monitor query client is unavailable in this deployment."
@@ -12348,7 +12348,7 @@ msgstr "同意说明已更新。请阅读并确认当前版本。"
 
 #: src/pages/LabsEnvironment.tsx:89
 msgid "The continuous sample coverage is too sparse for a stable comparison."
-msgstr "连续采样覆盖过于稀疏，无法进行稳定比较。"
+msgstr "连续采样数据覆盖不足，无法得出稳定的比较结果。"
 
 #: src/pages/LabsEnvironment.tsx:313
 msgid "The cooldown prevents accidental repeat analysis."
@@ -12393,7 +12393,7 @@ msgstr "确定性政策没有返回额外说明。"
 
 #: src/pages/LabsEnvironment.tsx:91
 msgid "The eligible history crosses incompatible power-device or algorithm regimes."
-msgstr "符合条件的历史数据跨越了不兼容的功率设备或算法阶段。"
+msgstr "符合条件的历史数据来自互不兼容的功率设备或算法体系。"
 
 #: src/components/PersonalContextPanel.tsx:363
 msgid "The end date must be after the start date."
@@ -12413,7 +12413,7 @@ msgstr "重新抽样活动后，估算方向变化过大。"
 
 #: src/components/trail-course-review/copy.tsx:401
 msgid "The event is inside a period without an accepted taper policy."
-msgstr "比赛已进入尚无获批减量策略的阶段。"
+msgstr "比赛日期所在时段尚无获批的减量策略。"
 
 #: src/components/PlanStart.tsx:1634
 msgid "The existing draft uses its saved inputs"
@@ -12943,7 +12943,7 @@ msgstr "这是面向成年、自主训练休闲户外公路 5 公里跑者的试
 
 #: src/pages/LabsEnvironment.tsx:912
 msgid "This is a retrospective historical association. It does not forecast a future run, prove that heat caused a heart-rate change, prescribe pace, measure adaptation or hydration, or assess heat safety."
-msgstr "这是一项回顾性的历史关联分析。它不会预测未来跑步、证明热环境导致心率变化、建议配速、衡量热适应或补水状态，也不评估高温安全。"
+msgstr "这项分析只反映历史数据中的关联，不能预测未来的跑步表现、证明高温导致心率变化、给出配速建议、衡量热适应或水分状态，也不能评估高温下运动是否安全。"
 
 #: src/pages/LabsEnvironment.tsx:830
 msgid "This is above your displayed historical range, so the curve does not extrapolate to it."
@@ -13063,7 +13063,7 @@ msgstr "暂时无法应用此策略。"
 
 #: src/components/trail-course-review/copy.tsx:405
 msgid "This policy cannot organize the event-near period."
-msgstr "此策略无法安排临赛阶段。"
+msgstr "此策略无法安排临赛阶段的训练。"
 
 #: src/components/PlanStart.tsx:2020
 msgid "This policy supports outdoor road running only. Terrain, treadmill, trail, and equipment preferences are unsupported inputs and are not inferred."
@@ -13134,7 +13134,7 @@ msgstr "此结果未通过实验的发布门槛。"
 
 #: src/pages/LabsEnvironment.tsx:75
 msgid "This result uses an earlier experiment model and needs to be run again."
-msgstr "该结果使用了旧版实验模型，需要重新运行。"
+msgstr "结果基于旧版实验模型，需要重新计算。"
 
 #: src/components/PlanStart.tsx:1800
 msgid "This reviewed 10K performance capability uses adult confirmation, direct 10K evidence, and history-anchored load caps. It does not diagnose, clear, or guarantee a performance outcome."
@@ -13477,7 +13477,7 @@ msgstr "越野跑"
 
 #: src/pages/Today.tsx:86
 msgid "Train to your broader plan"
-msgstr "结合整体计划训练"
+msgstr "按整体计划训练"
 
 #: src/components/GoalEditor.tsx:47
 msgid "Train toward a specific race date"
@@ -13802,7 +13802,7 @@ msgstr "近期计划"
 
 #: src/pages/admin/AdminIncidents.tsx:230
 msgid "Update message (optional)"
-msgstr "更新信息（可选）"
+msgstr "更新内容（选填）"
 
 #: src/components/PlanStart.tsx:343
 msgid "Update Praxys before continuing with this plan."
@@ -13963,7 +13963,7 @@ msgstr "使用者"
 
 #: src/components/PersonalContextPanel.tsx:1106
 msgid "Used only for the confirmed purpose and active period"
-msgstr "仅用于已确认的用途和有效期"
+msgstr "仅在有效期内用于已确认的用途"
 
 #: src/pages/admin/AdminUsers.tsx:620
 msgid "User"
@@ -14400,7 +14400,7 @@ msgstr "为什么这是保守调整"
 
 #: src/pages/LabsEnvironment.tsx:948
 msgid "Why this remains experimental"
-msgstr "为什么它仍属于实验"
+msgstr "为什么仍处于实验阶段"
 
 #: src/pages/Setup.tsx:901
 msgid "Will sync:"
@@ -14680,7 +14680,7 @@ msgstr "符合条件的跑步尚未覆盖足够多样的温湿度条件。"
 
 #: src/pages/Settings.tsx:1589
 msgid "Your export is a portable snapshot of the data stored in Praxys."
-msgstr "数据导出文件是 Praxys 中所存数据的便携式快照。"
+msgstr "导出文件是 Praxys 所存数据的一份快照，便于转移。"
 
 #: src/components/ManagedPlanSettingsCard.tsx:639
 #~ msgid "Your external planner remains in control."
@@ -14721,7 +14721,7 @@ msgstr "你的历史环境响应曲线"
 
 #: src/pages/LabsEnvironment.tsx:100
 msgid "Your history includes enough broad sample coverage, but the full analysis must confirm that power, heart rate, and Critical Power use one compatible Stryd regime."
-msgstr "历史数据具备足够的总体采样覆盖，但仍需完整分析确认功率、心率和临界功率来自兼容的 Stryd 数据体系。"
+msgstr "历史数据的总体采样覆盖已足够，但仍需通过完整分析，确认功率、心率和阈值功率使用同一套兼容的 Stryd 数据体系。"
 
 #: src/pages/Settings.tsx:750
 msgid "Your identity in Praxys"
@@ -14759,11 +14759,11 @@ msgstr "Praxys 邀请码：{0}\n"
 
 #: src/pages/LabsEnvironment.tsx:276
 msgid "Your request is stored durably and will run separately from the app."
-msgstr "请求已安全保存，并会与应用分开运行。"
+msgstr "请求已持久保存，后续将独立于应用执行。"
 
 #: src/pages/LabsEnvironment.tsx:892
 msgid "Your result is not pooled with other users and is not donated to cohort research."
-msgstr "你的结果不会与其他用户合并，也不会捐赠给群体研究。"
+msgstr "分析结果不会与其他用户的结果汇总，也不会用于队列研究。"
 
 #: src/pages/LabsEnvironment.tsx:1206
 msgid "Your result needs recomputing"
@@ -15063,7 +15063,7 @@ msgstr "可以查看 14 天计划提案"
 
 #: src/components/trail-course-review/copy.tsx:459
 msgid "可比的越野、爬升或路面训练历史不足。"
-msgstr "可比的越野、爬升或路面训练历史不足。"
+msgstr "类似的越野、爬升或路面训练经历不足。"
 
 #: src/components/trail-course-review/copy.tsx:240
 msgid "可用于生成"
@@ -15135,7 +15135,7 @@ msgstr "季节预期"
 
 #: src/components/trail-course-review/copy.tsx:418
 msgid "它超出非超长距离单日策略范围。"
-msgstr "它超出非超长距离单日策略范围。"
+msgstr "超出策略适用范围：仅适用于非超长距离的单日赛事。"
 
 #: src/components/trail-course-review/copy.tsx:281
 msgid "完成赛事"
@@ -15330,11 +15330,11 @@ msgstr "无偏好"
 
 #: src/components/trail-course-review/copy.tsx:475
 msgid "无法依据已观察历史约束下坡训练。"
-msgstr "无法依据已观察历史约束下坡训练。"
+msgstr "无法根据已有训练记录确定下坡训练的范围。"
 
 #: src/components/trail-course-review/copy.tsx:463
 msgid "无法依据已观察经历约束赛道专项训练。"
-msgstr "无法依据已观察经历约束赛道专项训练。"
+msgstr "无法根据已有训练经历确定赛道专项训练的范围。"
 
 #: src/components/TrailCourseReview.tsx:664
 #: src/components/TrailCourseReview.tsx:691
@@ -15535,7 +15535,7 @@ msgstr "松散碎石"
 
 #: src/components/trail-course-review/copy.tsx:478
 msgid "查看下降训练经历"
-msgstr "查看下降训练经历"
+msgstr "查看下坡训练经历"
 
 #: src/components/trail-course-review/copy.tsx:502
 msgid "查看你的回答"
@@ -15548,7 +15548,7 @@ msgstr "查看最新版本"
 
 #: src/components/trail-course-review/copy.tsx:466
 msgid "查看可比训练经历"
-msgstr "查看可比训练经历"
+msgstr "查看类似训练经历"
 
 #: src/components/trail-course-review/copy.tsx:442
 msgid "查看技术特征"
@@ -15640,7 +15640,7 @@ msgstr "此未启用切片不能生成提案。"
 
 #: src/components/trail-course-review/copy.tsx:406
 msgid "此策略无法安排临赛阶段。"
-msgstr "此策略无法安排临赛阶段。"
+msgstr "此策略无法安排临赛阶段的训练。"
 
 #: src/components/trail-course-review/copy.tsx:186
 msgid "此请求用时较长，请勿关闭本页面。"
@@ -15672,7 +15672,7 @@ msgstr "每周可训练时间"
 
 #: src/components/trail-course-review/copy.tsx:402
 msgid "比赛已进入尚无获批减量策略的阶段。"
-msgstr "比赛已进入尚无获批减量策略的阶段。"
+msgstr "比赛日期所在时段尚无获批的减量策略。"
 
 #: src/components/trail-course-review/copy.tsx:63
 msgid "比赛形式"
@@ -15977,7 +15977,7 @@ msgstr "近期下降训练"
 
 #: src/components/trail-course-review/copy.tsx:471
 msgid "近期下降训练经历不足。"
-msgstr "近期下降训练经历不足。"
+msgstr "近期下坡训练经历不足。"
 
 #: src/components/trail-course-review/copy.tsx:115
 msgid "近期爬升训练"
@@ -15997,7 +15997,7 @@ msgstr "近期跑步连续性"
 
 #: src/components/trail-course-review/copy.tsx:447
 msgid "近期跑步连续性未达到已接受的历史门槛。"
-msgstr "近期跑步连续性未达到已接受的历史门槛。"
+msgstr "近期跑步的持续性未达到认可的训练历史要求。"
 
 #: src/components/TrailCourseReview.tsx:1112
 msgid "还需补充少量信息，Praxys 才能检查准备情况"
