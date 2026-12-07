@@ -374,7 +374,7 @@ msgstr "{total, plural, other {# 项活动}}"
 #. placeholder {1}: failures.length
 #: src/pages/Setup.tsx:767
 msgid "{total, plural, one {Sync failed for {0} of # source.} other {Sync failed for {1} of # sources.}}"
-msgstr "{total, plural, other {同步失败：{1} 个来源中的 # 个。}}"
+msgstr "{total, plural, other {# 个数据来源中，{1} 个同步失败。}}"
 
 #. placeholder {0}: data.projected_dates?.length ?? 0
 #: src/components/charts/FormSparkline.tsx:232
@@ -777,7 +777,7 @@ msgstr "当前故障"
 #. placeholder {0}: incidents.total
 #: src/pages/admin/AdminOps.tsx:807
 msgid "Active incidents: {0}"
-msgstr "活跃事件：{0}"
+msgstr "未解决事件：{0}"
 
 #: src/components/ActivityDFA.tsx:278
 msgid "Active timer time:"
@@ -1338,7 +1338,7 @@ msgstr "尝试"
 
 #: src/pages/admin/AdminOps.tsx:1752
 msgid "attempts"
-msgstr "尝试次数"
+msgstr "次尝试"
 
 #. placeholder {0}: item.attempt_count
 #: src/pages/admin/AdminOps.tsx:1156
@@ -1363,7 +1363,7 @@ msgstr "授权链接不可用"
 
 #: src/pages/Setup.tsx:210
 msgid "Authorize Praxys with Strava in your browser. Praxys only syncs activities from Strava."
-msgstr "请在浏览器中为 Praxys 授权 Strava。Praxys 仅从 Strava 同步活动数据。"
+msgstr "在浏览器中通过 Strava 授权 Praxys。Praxys 仅从 Strava 同步活动数据。"
 
 #: src/pages/Settings.tsx:833
 msgid "Auto"
@@ -1535,7 +1535,7 @@ msgstr "Azure Monitor 无法刷新此部分。"
 
 #: src/pages/admin/AdminOps.tsx:358
 msgid "Azure Monitor did not respond before the operations deadline."
-msgstr "Azure Monitor 在运维截止时间前没有响应。"
+msgstr "Azure Monitor 未在运维操作的时限内响应。"
 
 #: src/pages/admin/AdminOps.tsx:360
 msgid "Azure Monitor returned an incomplete result, so this section was not refreshed."
@@ -1829,7 +1829,7 @@ msgstr "Praxys 仍会完整保留训练"
 
 #: src/pages/admin/AdminOps.tsx:397
 msgid "CAPTCHA required"
-msgstr "需要 CAPTCHA"
+msgstr "需要人机验证"
 
 #: src/components/trail-course-review/copy.tsx:337
 msgid "Carbohydrate drink"
@@ -2919,7 +2919,7 @@ msgstr "无法加载事件"
 
 #: src/pages/admin/AdminOps.tsx:342
 msgid "Couldn't load operations summary"
-msgstr "无法加载运营摘要"
+msgstr "无法加载运维概况"
 
 #: src/pages/admin/AdminFeedback.tsx:333
 msgid "Couldn't record the readiness judgment."
@@ -4538,7 +4538,7 @@ msgstr "更新用户角色失败。"
 #. placeholder {0}: platform.systemic_failures.length
 #: src/pages/admin/AdminOps.tsx:873
 msgid "Failure classes observed: {0}."
-msgstr "观察到的失败类别：{0}。"
+msgstr "已发现的故障类型：{0}。"
 
 #: src/pages/admin/AdminOps.tsx:1720
 msgid "failures"
@@ -4604,7 +4604,7 @@ msgstr "反馈已提交"
 
 #: src/pages/admin/AdminOps.tsx:830
 msgid "Feedback state unavailable"
-msgstr "反馈状态不可用"
+msgstr "暂无法获取反馈状态"
 
 #: src/components/FeedbackDialog.tsx:571
 #: src/pages/admin/AdminFeedback.tsx:458
@@ -5495,7 +5495,7 @@ msgstr "事件管理"
 
 #: src/pages/admin/AdminOps.tsx:809
 msgid "Incident state unavailable"
-msgstr "事件状态不可用"
+msgstr "暂无法获取事件状态"
 
 #: src/pages/admin/AdminLayout.tsx:25
 msgid "Incidents"
@@ -5811,7 +5811,7 @@ msgstr "公里分段以已记录距离首次达到每公里的采样点为边界
 
 #: src/pages/Analysis.tsx:310
 msgid "km/wk"
-msgstr "公里/周"
+msgstr "km/周"
 
 #: src/components/WorkoutStructureEditor.tsx:149
 msgid "label"
@@ -5880,11 +5880,11 @@ msgstr "最近状态：{0}"
 
 #: src/pages/admin/AdminOps.tsx:848
 msgid "Last known: {alertTitle}"
-msgstr "最近状态：{alertTitle}"
+msgstr "上次获取的状态：{alertTitle}"
 
 #: src/pages/admin/AdminOps.tsx:867
 msgid "Last known: {systemicTitle}"
-msgstr "最近状态：{systemicTitle}"
+msgstr "上次获取的状态：{systemicTitle}"
 
 #: src/pages/ActivityDetail.tsx:175
 #~ msgid "Last lap"
@@ -6358,7 +6358,7 @@ msgstr "用于访问权限、通知和服务状态的管理入口。"
 
 #: src/pages/admin/AdminOps.tsx:343
 msgid "Management routes remain available. Retry the aggregate health snapshot."
-msgstr "管理入口仍可用。请重试获取聚合健康快照。"
+msgstr "管理入口仍可用。请重试加载汇总健康状态快照。"
 
 #: src/components/WorkoutStructureEditor.tsx:1439
 #: src/components/WorkoutStructureEditor.tsx:1488
@@ -7004,7 +7004,7 @@ msgstr "未找到兼容的 ECG 心率胸带。"
 
 #: src/pages/admin/AdminOps.tsx:1759
 msgid "No connection attempts were recorded in this window."
-msgstr "在此时间窗口内未记录连接尝试。"
+msgstr "该时段未记录到连接尝试。"
 
 #: src/components/HeatAdaptationPanel.tsx:445
 #~ msgid "No contributing heat session yet"
@@ -7299,7 +7299,7 @@ msgstr "在此时间窗口内未记录同步尝试。"
 
 #: src/pages/admin/AdminOps.tsx:1728
 msgid "No systemic failure classes were recorded in this window."
-msgstr "在此时间窗口内未记录系统性故障类别。"
+msgstr "该时段未记录到系统性故障类别。"
 
 #: src/pages/admin/AdminOps.tsx:608
 msgid "No systemic sync failures"
@@ -10497,7 +10497,7 @@ msgstr "查看赛事范围"
 
 #: src/components/PlanStart.tsx:1661
 msgid "Review existing draft"
-msgstr "审核现有草稿"
+msgstr "查看现有草稿"
 
 #: src/components/ManagedPlanSettingsCard.tsx:560
 #~ msgid "Review experimental access"
@@ -10570,7 +10570,7 @@ msgstr "查看近期跑步记录"
 
 #: src/pages/admin/AdminFeedback.tsx:426
 msgid "Review reports, manage screenshots, and sync linked GitHub issues."
-msgstr "审核报告、管理截图，并同步关联的 GitHub issue。"
+msgstr "审阅反馈、管理截图，并同步关联的 GitHub 工单。"
 
 #: src/pages/admin/AdminFeedback.tsx:587
 #: src/pages/admin/AdminFeedback.tsx:610
@@ -11435,7 +11435,7 @@ msgstr "睡眠得分与{metricLabel}"
 
 #: src/pages/Setup.tsx:203
 msgid "Sleep score, HRV, readiness"
-msgstr "睡眠得分、HRV、准备度"
+msgstr "睡眠评分、HRV、准备度"
 
 #: src/pages/Settings.tsx:69
 msgid "Sleep, HRV, readiness"
@@ -11797,7 +11797,7 @@ msgstr "成功"
 
 #: src/pages/admin/AdminOps.tsx:1683
 msgid "successful"
-msgstr "成功率"
+msgstr "成功"
 
 #: src/components/PersonalContextPanel.tsx:1606
 #~ msgid "Suggest a bounded adjustment to the current plan."
@@ -12441,7 +12441,7 @@ msgstr "未启用的越野 API 已报告删除越野草稿。你的 Praxys 账�
 
 #: src/pages/admin/AdminOps.tsx:816
 msgid "The incident aggregate could not be refreshed."
-msgstr "无法刷新事件聚合数据。"
+msgstr "无法刷新事件汇总数据。"
 
 #: src/pages/LabsEnvironment.tsx:274
 msgid "The isolated worker is building the aggregate response from your eligible activity data."
@@ -12595,7 +12595,7 @@ msgstr "该平台要求训练时长必须大于 0。"
 
 #: src/pages/admin/AdminOps.tsx:815
 msgid "The public status feed has no unresolved incidents."
-msgstr "公共状态源中没有未解决事件。"
+msgstr "公开状态数据源中没有未解决的事件。"
 
 #: src/pages/LabsEnvironment.tsx:387
 #: src/pages/LabsEnvironment.tsx:1015
@@ -12995,7 +12995,7 @@ msgstr "此旧版训练没有可供交付的结构化步骤。"
 
 #: src/pages/Verify.tsx:71
 msgid "This link is invalid or has expired. Try signing in to request a new link."
-msgstr "此链接无效或已过期。请尝试登录以申请新链接。"
+msgstr "链接无效或已过期。试试登录，获取新的验证链接。"
 
 #: src/pages/McpAuthorization.tsx:196
 msgid "This link is invalid, expired, or belongs to another account. Start a new request from the plugin."
@@ -14232,7 +14232,7 @@ msgstr "天气、空气质量、交通、能见度或路面条件不安全"
 
 #: src/pages/admin/AdminOps.tsx:371
 msgid "Web"
-msgstr "网页端"
+msgstr "Web"
 
 #: src/components/MobileApp.tsx:67
 msgid "WeChat Mini Program"
