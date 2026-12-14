@@ -2235,7 +2235,7 @@ msgstr "Coach 需要更新解读，同步数据后可重新生成。"
 
 #: src/pages/admin/AdminOps.tsx:1448
 msgid "Coach useful-vote rate"
-msgstr "Coach 有用投票率"
+msgstr "教练“有用”票占比"
 
 #: src/pages/admin/AdminOps.tsx:780
 #~ msgid "Coach usefulness"
@@ -2279,7 +2279,7 @@ msgstr "接下来"
 
 #: src/pages/admin/AdminUsers.tsx:470
 msgid "Committed / cap"
-msgstr "已承诺 / 上限"
+msgstr "已占用／上限"
 
 #: src/pages/admin/AdminCommunications.tsx:142
 #: src/pages/admin/AdminLayout.tsx:26
@@ -3244,7 +3244,7 @@ msgstr "日活用户数"
 
 #: src/pages/admin/AdminOps.tsx:1477
 msgid "DAU, WAU, and MAU use authenticated request activity for context. Today and Coach metrics use trusted backend telemetry."
-msgstr "DAU、WAU 和 MAU 以已认证请求活动为统计依据；Today 与 Coach 指标来自可信后端遥测。"
+msgstr "DAU、WAU、MAU 参考已认证请求的活跃情况。今日和教练的指标使用可信的后端遥测数据。"
 
 #: src/pages/admin/AdminOps.tsx:809
 #~ msgid "DAU, WAU, and MAU use authenticated request activity for context. Today and Coach rates use trusted backend telemetry."
@@ -4069,7 +4069,7 @@ msgstr "请输入邮箱。"
 
 #: src/pages/admin/AdminUsers.tsx:857
 msgid "Email link"
-msgstr "邮件链接"
+msgstr "通过邮件发送"
 
 #: src/pages/Verify.tsx:55
 msgid "Email verified"
@@ -5716,11 +5716,11 @@ msgstr "判断已记录，但无法同步 GitHub 的 agent-ready 标签。"
 
 #: src/pages/admin/AdminFeedback.tsx:353
 msgid "Judgment recorded, but the linked issue belongs to a different repository configuration."
-msgstr "判断已记录，但关联议题属于另一项仓库配置。"
+msgstr "判断已记录，但关联议题所属的仓库与配置不一致。"
 
 #: src/pages/admin/AdminFeedback.tsx:345
 msgid "Judgment recorded. The linked issue is not open, so no label was added."
-msgstr "判断已记录。关联议题未开启，因此未添加标签。"
+msgstr "判断已记录。关联议题不处于开放状态，因此未添加标签。"
 
 #: src/pages/admin/AdminFeedback.tsx:349
 msgid "Judgment recorded. This feedback has no linked GitHub issue."
@@ -6992,7 +6992,7 @@ msgstr "尚未将任何变更类别提升为免审类别。系统正在记录决
 
 #: src/pages/admin/AdminOps.tsx:1466
 msgid "No Coach votes were recorded in this window."
-msgstr "在此时间窗口内未记录 Coach 投票。"
+msgstr "本时段未记录到教练投票。"
 
 #: src/pages/Login.tsx:658
 msgid "No code yet?"
@@ -7832,7 +7832,7 @@ msgstr "打开微信，点击扫一扫，对准二维码，即可在手机上使
 
 #: src/pages/admin/AdminIncidents.tsx:138
 msgid "Open, update, resolve, and remove incidents shown on the public status page."
-msgstr "创建、更新、解决和删除公共状态页上显示的事件。"
+msgstr "创建、更新、解决和删除公开状态页上的事件。"
 
 #: src/pages/admin/AdminIncidents.tsx:174
 msgid "Opening update message (optional)"
@@ -9292,7 +9292,7 @@ msgstr "重新分析并分流"
 
 #: src/pages/admin/AdminFeedback.tsx:450
 msgid "Re-run triage refreshes analysis and routing. It grants no publication permission and does not directly create a GitHub issue. Consent receipt status is diagnostic: current does not mean eligible, queued, or guaranteed to publish; all existing review and publication gates still apply."
-msgstr "重新分析并分流会刷新分析和分流结果，但不会授予发布权限，也不会直接创建 GitHub Issue。授权凭据状态仅供诊断：“当前版本”不代表反馈符合发布条件、已进入队列或一定会发布；所有既有审核与发布门禁仍然适用。"
+msgstr "重新分析并分流会更新分析和分流结果，但不会授予发布权限，也不会直接创建 GitHub 议题。授权凭据状态仅供诊断：状态为“当前”不代表符合发布条件、已进入队列或一定会发布；仍需通过所有现有审核与发布门禁。"
 
 #: src/pages/admin/AdminFeedback.tsx:369
 #~ msgid "Re-run triage refreshes analysis and routing. It grants no publication permission and does not directly create a GitHub issue. Feedback that already has current publication authorization may still continue through the normal review and publication gates."
@@ -9634,7 +9634,7 @@ msgstr "对账并重试"
 
 #: src/pages/admin/AdminOps.tsx:680
 msgid "Reconciliation completed without replaying a workout."
-msgstr "对账完成，未重试训练下发。"
+msgstr "核对已完成，未重新下发训练。"
 
 #: src/components/UpcomingPlanCard.tsx:243
 msgid "Reconnect {target} to continue delivery. The Praxys plan remains canonical."
@@ -9773,7 +9773,7 @@ msgstr "恢复始终先核对数据来源日历。冲突和结果不确定的情
 
 #: src/pages/admin/AdminOps.tsx:679
 msgid "Recovery completed after a fresh provider reconciliation."
-msgstr "已完成恢复，并重新核对了数据来源日历。"
+msgstr "重新核对数据来源后，恢复已完成。"
 
 #: src/pages/admin/AdminOps.tsx:668
 msgid "Recovery completed only partially. Review the refreshed queue before taking another action."
@@ -9785,7 +9785,7 @@ msgstr "恢复未能完成。请刷新队列后重试。"
 
 #: src/pages/admin/AdminOps.tsx:659
 msgid "Recovery could not start because the delivery state changed. Review the refreshed queue."
-msgstr "恢复未能开始，因为下发状态已变更。请查看已刷新的队列。"
+msgstr "下发状态已变化，无法启动恢复。请查看刷新后的队列。"
 
 #: src/pages/Today.tsx:593
 msgid "Recovery data hasn't synced yet. Showing the latest reading from {recoveryLatestLabel}."
@@ -9855,7 +9855,7 @@ msgstr "恢复不足或明显疲劳尚未消退"
 
 #: src/pages/admin/AdminOps.tsx:672
 msgid "Recovery was skipped because delivery eligibility changed. Review the refreshed queue."
-msgstr "恢复已跳过，因为下发条件已变更。请查看已刷新的队列。"
+msgstr "下发条件已变化，已跳过恢复。请查看刷新后的队列。"
 
 #: src/components/PersonalContextPanel.tsx:227
 msgid "Red-flag symptoms"
@@ -13369,11 +13369,11 @@ msgstr "今日"
 
 #: src/pages/admin/AdminOps.tsx:1473
 msgid "Today and Coach telemetry is unavailable."
-msgstr "今日和 Coach 遥测数据暂不可用。"
+msgstr "今日和教练的遥测数据暂不可用。"
 
 #: src/pages/admin/AdminOps.tsx:1404
 msgid "Today engagement"
-msgstr "Today 互动"
+msgstr "今日互动"
 
 #: src/pages/admin/AdminOps.tsx:746
 #~ msgid "Today reach"
@@ -14755,7 +14755,7 @@ msgid "Your Praxys invitation code: {0}\n"
 "Finish registering here: {1}"
 msgstr "Praxys 邀请码：{0}\n"
 "\n"
-"注册链接：{1}"
+"点击链接完成注册：{1}"
 
 #: src/pages/LabsEnvironment.tsx:276
 msgid "Your request is stored durably and will run separately from the app."
