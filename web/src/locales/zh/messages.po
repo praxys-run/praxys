@@ -742,7 +742,7 @@ msgstr "操作"
 
 #: src/pages/admin/AdminCommunications.tsx:261
 msgid "Activate"
-msgstr "激活"
+msgstr "启用"
 
 #: src/components/ManagedPlanSettingsCard.tsx:1201
 #~ msgid "Activate managed plan"
@@ -1038,7 +1038,7 @@ msgstr "智能体学习"
 
 #: src/pages/admin/AdminFeedback.tsx:507
 msgid "Agent readiness"
-msgstr "Agent-ready 判断"
+msgstr "智能体准备度"
 
 #: src/pages/admin/AdminFeedback.tsx:666
 msgid "Agent-ready applies only to feedback already linked to a public GitHub issue. A positive judgment synchronizes the label; when it newly labels an open, non-backlogged linked issue, the assignment workflow hands it to Copilot. A negative judgment removes the label, but an existing assignment or PR may remain."
@@ -1046,7 +1046,7 @@ msgstr "仅当反馈已关联到公开的 GitHub Issue 时，agent-ready 才适�
 
 #: src/pages/admin/AdminOps.tsx:1603
 msgid "agent-ready candidates"
-msgstr "agent-ready 候选"
+msgstr "可交由智能体处理的候选项"
 
 #: src/pages/admin/AdminOps.tsx:1534
 #~ msgid "Agent-ready candidates"
@@ -1404,7 +1404,7 @@ msgstr "自动分析不可用，其数值已隐藏。"
 
 #: src/pages/admin/AdminOps.tsx:1244
 msgid "Automatic delivery is within policy, or athlete-owned conflicts remain in the athlete workflow."
-msgstr "自动下发符合策略；其余冲突仍需运动员在自己的流程中处理。"
+msgstr "自动下发符合策略，或归运动员处理的冲突仍留在运动员端流程中。"
 
 #: src/components/PlanStart.tsx:235
 #~ msgid "Automatic generation is not available for this goal yet. Praxys will not reuse another policy outside its accepted scope."
@@ -3090,7 +3090,7 @@ msgstr "CTL（长期负荷）"
 
 #: src/components/charts/FormSparkline.tsx:254
 msgid "CTL and ATL are long-term and recent modeled training loads. TSB = CTL − ATL; it is not a direct measure of recovery or readiness."
-msgstr "CTL 和 ATL 分别代表长期和近期的模型训练负荷。TSB = CTL − ATL；它不能直接反映恢复或准备度。"
+msgstr "CTL 和 ATL 分别是模型估算的长期和近期训练负荷。TSB = CTL − ATL；它并不直接衡量恢复情况或准备度。"
 
 #: src/components/charts/FitnessFatigueChart.tsx:334
 msgid "CTL models longer-term training load, ATL models recent training load, and TSB is their difference. These are load-model estimates, not direct measures of recovery or readiness."
@@ -3227,7 +3227,7 @@ msgstr "数据库"
 
 #: src/pages/admin/AdminOps.tsx:1337
 msgid "Database health failures"
-msgstr "数据库健康检查失败"
+msgstr "数据库健康检查失败次数"
 
 #: src/components/WorkoutPlanEditor.tsx:665
 msgid "Date"
@@ -4579,7 +4579,7 @@ msgstr "疲劳"
 
 #: src/pages/admin/AdminFeedback.tsx:221
 msgid "Feature"
-msgstr "功能请求"
+msgstr "功能"
 
 #: src/components/FeedbackDialog.tsx:94
 msgid "Feature request"
@@ -5538,11 +5538,11 @@ msgstr "信息"
 
 #: src/components/WorkoutStructureEditor.tsx:1773
 msgid "Insert after"
-msgstr "后插入"
+msgstr "在后面插入"
 
 #: src/components/WorkoutStructureEditor.tsx:1767
 msgid "Insert before"
-msgstr "前插入"
+msgstr "在前面插入"
 
 #: src/components/UpcomingPlanCard.tsx:1617
 msgid "Inspect context"
@@ -6068,7 +6068,7 @@ msgstr "实时"
 
 #: src/pages/admin/AdminOps.tsx:1318
 msgid "Live component health is unavailable."
-msgstr "实时组件健康状态不可用。"
+msgstr "暂无组件实时健康状态数据。"
 
 #: src/components/Layout.tsx:36
 msgid "Live demo — real training data, read-only"
@@ -6897,7 +6897,7 @@ msgstr "较新版本的训练结构"
 
 #: src/pages/admin/AdminFeedback.tsx:495
 msgid "Newly triaged work will appear here when admin action is needed."
-msgstr "新分诊且需要管理员处理的工作会显示在这里。"
+msgstr "新完成初步评估、需要管理员处理的工单会显示在这里。"
 
 #: src/components/ActivityDFA.tsx:331
 #: src/pages/History.tsx:100
@@ -7024,7 +7024,7 @@ msgstr "目前尚无符合条件的环境范围"
 
 #: src/pages/LabsEnvironment.tsx:1209
 msgid "No curve is available yet"
-msgstr "暂时无法生成曲线"
+msgstr "暂无曲线"
 
 #: src/pages/Today.tsx:415
 #: src/pages/Today.tsx:428
@@ -7572,7 +7572,7 @@ msgstr "备注"
 
 #: src/pages/admin/AdminUsers.tsx:696
 msgid "Note (optional)"
-msgstr "备注（可选）"
+msgstr "备注（选填）"
 
 #: src/components/PersonalContextPanel.tsx:1097
 msgid "Note deleted"
@@ -7760,7 +7760,7 @@ msgstr "只会移除 Praxys 下发记录中的训练。手动添加及其他教�
 #: src/components/WorkoutStructureEditor.tsx:1487
 #: src/pages/admin/AdminUsers.tsx:388
 msgid "Open"
-msgstr "开放"
+msgstr "不限"
 
 #: src/pages/admin/AdminOps.tsx:434
 #~ msgid "Open alert runbook"
@@ -7917,7 +7917,7 @@ msgstr "可选试点测试"
 
 #: src/components/WorkoutPlanEditor.tsx:859
 msgid "Optional session-level notes"
-msgstr "可选的整节训练备注"
+msgstr "本次训练的备注（选填）"
 
 #: src/components/WorkoutPlanEditor.tsx:469
 #~ msgid "Optional structure, terrain, or intent"
@@ -8033,11 +8033,11 @@ msgstr "配速"
 
 #: src/components/WorkoutStructureEditor.tsx:338
 msgid "Pace · min/km"
-msgstr "配速 · 分/公里"
+msgstr "配速（分/km）"
 
 #: src/components/WorkoutStructureEditor.tsx:337
 msgid "Pace · min/mi"
-msgstr "配速 · 分/英里"
+msgstr "配速（分/mi）"
 
 #: src/components/WorkoutStructureEditor.tsx:162
 #~ msgid "Pace · sec/km"
@@ -8053,7 +8053,7 @@ msgstr "配速 · 阈值差（秒/公里）"
 
 #: src/components/WorkoutStructureEditor.tsx:340
 msgid "Pace · threshold delta in sec/mi"
-msgstr "配速 · 阈值差（秒/英里）"
+msgstr "配速与阈值配速之差（秒/mi）"
 
 #: src/components/ActivityDFA.tsx:220
 #: src/components/ActivityDFA.tsx:315
@@ -8357,7 +8357,7 @@ msgstr "平台错误"
 
 #: src/pages/admin/AdminOps.tsx:1633
 msgid "Platform health"
-msgstr "平台健康"
+msgstr "平台运行状况"
 
 #: src/pages/admin/AdminOps.tsx:1638
 msgid "Platform telemetry is unavailable."
@@ -8450,7 +8450,7 @@ msgstr "功率 · %CP"
 
 #: src/components/WorkoutStructureEditor.tsx:332
 msgid "Power · watts"
-msgstr "功率 · 瓦"
+msgstr "功率（W）"
 
 #: src/components/ActivityDFA.tsx:220
 #: src/components/ActivityDFA.tsx:315
@@ -8599,7 +8599,7 @@ msgstr "Praxys 无法确定所在时区。请检查设备设置后重试。"
 
 #: src/components/UpcomingPlanCard.tsx:757
 msgid "Praxys could not finish delivery. Retrying keeps the Praxys version canonical."
-msgstr "Praxys 未能完成下发。重试后仍以 Praxys 版本为准。"
+msgstr "Praxys 未能完成发送。重试后仍以 Praxys 版本为准。"
 
 #: src/App.tsx:117
 msgid "Praxys could not finish loading this page after an app update. Reload once to use the current version."
@@ -9028,7 +9028,7 @@ msgstr "预测"
 #: src/pages/admin/AdminUsers.tsx:645
 #: src/pages/admin/AdminUsers.tsx:1051
 msgid "Promote"
-msgstr "提升"
+msgstr "设为管理员"
 
 #: src/pages/admin/AdminUsers.tsx:635
 #: src/pages/admin/AdminUsers.tsx:1025
@@ -10009,11 +10009,11 @@ msgstr "其他条件合格的活动中，相对湿度缺失过多。"
 
 #: src/pages/LabsEnvironment.tsx:1259
 msgid "Relative modeled heart rate across your observed wet-bulb-proxy range, holding the fitted comparison at a common recorded-power reference."
-msgstr "在已观测湿球温度代理值范围内，以共同记录功率为参照显示相对模型心率。"
+msgstr "在已观测的湿球温度代理值范围内，展示模型估算的相对心率；拟合比较统一以已记录的功率为参照。"
 
 #: src/pages/LabsEnvironment.tsx:1258
 msgid "Relative modeled heart rate is shown only in ranges with enough comparable-power evidence. Unsupported ranges remain blank and are never connected."
-msgstr "仅在可比功率证据充足的区间显示相对模型心率。支持不足的区间保持空白，且不会连接。"
+msgstr "仅在有足够可比功率数据的区间显示模型估算的相对心率。数据不足的区间留空，也不会跨越这些区间连线。"
 
 #: src/pages/LabsEnvironment.tsx:523
 msgid "Relative modeled HR"
@@ -10155,7 +10155,7 @@ msgstr "申请邀请"
 
 #: src/pages/admin/AdminOps.tsx:1333
 msgid "Request p95"
-msgstr "请求 p95"
+msgstr "请求耗时 p95"
 
 #: src/components/trail-course-review/copy.tsx:127
 msgid "Requested"
@@ -10397,7 +10397,7 @@ msgstr "请重试。未加载的数据不会被猜测或替换。"
 
 #: src/components/UpcomingPlanCard.tsx:748
 msgid "Retry this delivery?"
-msgstr "重试下发此训练？"
+msgstr "重新发送此训练？"
 
 #: src/pages/admin/AdminCommunications.tsx:131
 msgid "Retry to load public communication banners."
@@ -11179,7 +11179,7 @@ msgstr "服务端来源"
 
 #: src/pages/admin/AdminOps.tsx:1254
 msgid "Service health"
-msgstr "服务健康"
+msgstr "服务健康状态"
 
 #: src/pages/admin/AdminIncidents.tsx:150
 msgid "Service incidents"
@@ -11768,7 +11768,7 @@ msgstr "Stryd 活动天气"
 
 #: src/components/WorkoutStructureEditor.tsx:356
 msgid "Stryd requires whole-number %CP bounds; a fractional value would be rounded."
-msgstr "Stryd 仅支持整数 %CP 边界；小数会被四舍五入。"
+msgstr "Stryd要求%CP上下限为整数，小数值会被四舍五入。"
 
 #: src/components/HeatAdaptationPanel.tsx:80
 #~ msgid "Stryd-provided activity weather"
@@ -11837,7 +11837,7 @@ msgstr "支持"
 
 #: src/pages/LabsEnvironment.tsx:1217
 msgid "Support ID"
-msgstr "支持 ID"
+msgstr "技术支持编号"
 
 #: src/components/trail-course-review/copy.tsx:150
 msgid "Support setup"
@@ -12488,7 +12488,7 @@ msgstr "无法加载最新版本。"
 
 #: src/components/WorkoutStructureEditor.tsx:351
 msgid "The legacy summary needs a duration and power range before it can be delivered without provider defaults."
-msgstr "旧版训练摘要需要时长和功率区间，才能在不依赖平台默认值的情况下交付。"
+msgstr "旧版训练摘要需包含时长和功率范围，才能在不使用数据来源默认值的情况下发送。"
 
 #: src/pages/LabsEnvironment.tsx:1313
 msgid "The line is a historical model inside supported ranges only. A blank range means comparable stable workload did not pass the display floor; Praxys does not estimate or connect through it. The shaded band shows aggregate uncertainty where the curve is supported. It does not identify a causal personal coefficient and never extrapolates beyond your observed domain. Wind, solar load, clothing, hydration, fatigue, and other unmeasured conditions can still differ between runs."
@@ -12563,35 +12563,35 @@ msgstr "已恢复上一项训练"
 
 #: src/components/WorkoutStructureEditor.tsx:358
 msgid "The provider cannot preserve this label or coaching instruction."
-msgstr "该平台无法保留此标签或训练提示。"
+msgstr "该数据来源无法保留此标签或训练提示。"
 
 #: src/components/WorkoutStructureEditor.tsx:353
 msgid "The provider cannot preserve this step semantic."
-msgstr "该平台无法保留此步骤类型。"
+msgstr "该数据来源无法保留此步骤的训练含义。"
 
 #: src/components/WorkoutStructureEditor.tsx:355
 msgid "The provider cannot preserve this target type."
-msgstr "该平台无法保留此目标类型。"
+msgstr "该数据来源无法保留此目标类型。"
 
 #: src/components/WorkoutStructureEditor.tsx:357
 msgid "The provider cannot preserve this termination type."
-msgstr "该平台无法保留此结束条件。"
+msgstr "该数据来源无法保留此结束条件。"
 
 #: src/components/WorkoutStructureEditor.tsx:350
 msgid "The provider cannot receive an empty structured workout."
-msgstr "该平台无法接收空的结构化训练。"
+msgstr "该数据来源无法接收空的结构化训练。"
 
 #: src/components/WorkoutStructureEditor.tsx:354
 msgid "The provider does not support structured-workout delivery yet."
-msgstr "该平台暂不支持结构化训练交付。"
+msgstr "该数据来源暂不支持接收结构化训练。"
 
 #: src/components/WorkoutStructureEditor.tsx:348
 msgid "The provider does not support this activity type."
-msgstr "该平台不支持此活动类型。"
+msgstr "该数据来源不支持此活动类型。"
 
 #: src/components/WorkoutStructureEditor.tsx:349
 msgid "The provider needs a positive workout duration."
-msgstr "该平台要求训练时长必须大于 0。"
+msgstr "该数据来源要求训练时长大于0。"
 
 #: src/pages/admin/AdminOps.tsx:815
 msgid "The public status feed has no unresolved incidents."
@@ -12833,7 +12833,7 @@ msgstr "本次检查已提交，结果见下方。"
 
 #: src/components/PlanStart.tsx:1388
 msgid "This client does not recognize the accepted policy input contract and will not guess how to create a plan."
-msgstr "此客户端无法识别已接受政策的输入约定，也不会猜测如何创建计划。"
+msgstr "当前客户端无法识别已接受策略的输入规范，不会凭猜测创建计划。"
 
 #: src/components/PlanStart.tsx:265
 #~ msgid "This client does not recognize the selected policy input contract and will not guess how to create a plan."
@@ -13570,7 +13570,7 @@ msgstr "此部署未配置可信的 Azure 遥测。"
 
 #: src/pages/admin/AdminOps.tsx:1637
 msgid "Trusted sync and connection outcomes from the backend telemetry boundary."
-msgstr "来自后端可信遥测边界的同步与连接结果。"
+msgstr "由后端遥测边界提供的可信同步与连接结果。"
 
 #: src/pages/admin/AdminOps.tsx:736
 #~ msgid "Trusted Today signals"
@@ -13655,7 +13655,7 @@ msgstr "请输入 DELETE 确认。"
 
 #: src/components/WorkoutStructureEditor.tsx:1655
 msgid "Type precise bounds in the visible unit."
-msgstr "请使用当前显示的单位输入精确上下界。"
+msgstr "按当前显示的单位输入精确的上下限。"
 
 #: src/pages/Goal.tsx:93
 msgid "Ultra distance power fractions (50K+) are estimates with limited research backing. Riegel's exponent is validated only up to marathon distance. Predictions beyond marathon carry significantly higher uncertainty due to factors like fueling, terrain, heat, and pacing strategy that dominate ultra performance but are not captured by power/pace models."
@@ -14457,7 +14457,7 @@ msgstr "处于参考区间内"
 
 #: src/components/WorkoutStructureEditor.tsx:324
 msgid "Work"
-msgstr "训练"
+msgstr "主训练"
 
 #: src/components/trail-course-review/states.tsx:251
 #: src/components/UpcomingPlanCard.tsx:325
@@ -14737,7 +14737,7 @@ msgstr "姓名"
 
 #: src/pages/LabsEnvironment.tsx:1253
 msgid "Your partial historical environmental-response curve"
-msgstr "你的部分历史环境响应曲线"
+msgstr "历史环境响应曲线（部分区间）"
 
 #: src/pages/LabsEnvironment.tsx:1316
 msgid "Your personal comparable-power range controls where the curve can be displayed. The fitted model still uses every otherwise eligible stable segment from 65–95% CP, so the display range does not discard broader model data."
