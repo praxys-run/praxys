@@ -429,7 +429,7 @@ msgstr "<0>今日信号</0> · 按计划训练、调整，或休息。"
 
 #: src/pages/Login.tsx:508
 msgid "<0>You're on the list.</0> We'll reach out from <1>{SUPPORT_EMAIL}</1> when a slot opens."
-msgstr "<0>你已进入候补名单。</0> 有名额时，我们会通过 <1>{SUPPORT_EMAIL}</1> 联系你。"
+msgstr "<0>已加入候补名单。</0>有名额时，我们会从<1>{SUPPORT_EMAIL}</1>发邮件联系你。"
 
 #: src/pages/Setup.tsx:706
 msgid "~{estimatedActivities} activities, ~{estimatedMinutes} min"
@@ -1207,7 +1207,7 @@ msgstr "训练分析"
 
 #: src/pages/ActivityDetail.tsx:165
 msgid "Analysis / Activity record"
-msgstr "分析 / 活动记录"
+msgstr "分析／活动记录"
 
 #: src/pages/admin/AdminFeedback.tsx:213
 #~ msgid "Analysis and routing refreshed. Publication permission and GitHub issue state were unchanged."
@@ -4665,7 +4665,7 @@ msgstr "首次完成、提升成绩和恢复规律跑步，适用的证据不同
 
 #: src/pages/ActivityDetail.tsx:174
 msgid "First recorded split"
-msgstr "首个记录分段"
+msgstr "已记录的首段"
 
 #: src/pages/Settings.tsx:59
 #: src/pages/Settings.tsx:1402
@@ -5892,7 +5892,7 @@ msgstr "最近状态：{systemicTitle}"
 
 #: src/pages/ActivityDetail.tsx:175
 msgid "Last recorded split"
-msgstr "末个记录分段"
+msgstr "已记录的末段"
 
 #. placeholder {0}: status.error
 #: src/pages/Settings.tsx:1027
@@ -6286,7 +6286,7 @@ msgstr "管理计划"
 
 #: src/pages/admin/AdminUsers.tsx:332
 msgid "Manage seats, roles, invitations, and waitlist onboarding."
-msgstr "管理席位、角色、邀请和候补名单接入。"
+msgstr "管理名额、角色、邀请及候补用户的注册流程。"
 
 #: src/pages/Admin.tsx:521
 #~ msgid "Manage users and invitation codes"
@@ -6865,7 +6865,7 @@ msgstr "网络错误，请重试。"
 #: src/pages/admin/AdminFeedback.tsx:155
 #: src/pages/admin/AdminFeedback.tsx:464
 msgid "New"
-msgstr "新建"
+msgstr "新提交"
 
 #: src/pages/admin/AdminCommunications.tsx:168
 msgid "New announcement"
@@ -7184,7 +7184,7 @@ msgstr "此未启用切片不能生成提案。"
 
 #: src/pages/admin/AdminFeedback.tsx:91
 msgid "No publication grant is recorded for this submission, so it cannot be published. This does not mean the submitter declined. Only the original submitter can choose to submit new feedback through the current form and explicitly opt in to publication as a public GitHub issue."
-msgstr "此提交未记录发布授权，因此无法发布。这并不表示提交者曾主动拒绝。只有原提交者可以选择通过当前版本的反馈表单提交一份新的反馈，并明确同意将其发布为公开的 GitHub Issue。"
+msgstr "这条反馈没有发布授权记录，无法发布，但这不代表提交者拒绝了发布。只有原提交者可以选择通过当前反馈表单重新提交反馈，并明确同意将其发布为公开的 GitHub Issue。"
 
 #: src/components/HeatAdaptationPanel.tsx:541
 #~ msgid "No qualifying condition range yet"
@@ -7667,7 +7667,7 @@ msgstr "开"
 
 #: src/pages/LabsEnvironment.tsx:1194
 msgid "One or more research diagnostics did not support predictive interpretation. Read the curve only as a pattern in eligible past runs."
-msgstr "一项或多项研究诊断不支持预测性解读。请仅将曲线视为合格历史跑步中的关联模式。"
+msgstr "一项或多项研究诊断结果不支持用于预测。曲线仅反映符合条件的历史跑步记录中的模式。"
 
 #: src/components/trail-course-review/copy.tsx:356
 msgid "One or more values is outside the accepted format or range."
@@ -8006,7 +8006,7 @@ msgstr "叠加对照"
 
 #: src/pages/ActivityDetail.tsx:220
 msgid "Overlay recorded metric"
-msgstr "选择叠加的逐时指标"
+msgstr "选择叠加曲线指标"
 
 #: src/pages/Today.tsx:433
 msgid "overnight score"
@@ -8920,7 +8920,7 @@ msgstr "作为 {0} 的主要来源"
 
 #: src/pages/ActivityDetail.tsx:192
 msgid "Primary recorded metric"
-msgstr "选择主曲线"
+msgstr "选择主曲线指标"
 
 #: src/pages/Settings.tsx:68
 msgid "Primary source for workout data"
@@ -9682,11 +9682,11 @@ msgstr "记录测试结果"
 
 #: src/pages/ActivityDetail.tsx:106
 msgid "Recorded and summary distances do not match."
-msgstr "逐时距离与整场距离不一致。"
+msgstr "记录距离与汇总距离不一致。"
 
 #: src/pages/ActivityDetail.tsx:229
 msgid "Recorded chart"
-msgstr "逐时记录图"
+msgstr "记录图表"
 
 #: src/components/ActivityTraceChart.tsx:213
 msgid "Recorded chart. Arrow keys move the time cursor; drag to select a time range."
@@ -9769,7 +9769,7 @@ msgstr "恢复"
 
 #: src/pages/admin/AdminOps.tsx:1061
 msgid "Recovery always reconciles the provider calendar first. Conflicts and uncertain provider outcomes stay athlete-resolved."
-msgstr "恢复始终先核对数据来源日历。冲突和结果不确定的情况仍需运动员处理。"
+msgstr "恢复时始终先核对数据来源的日历。如有冲突，或数据来源的处理结果不确定，仍需由运动员解决。"
 
 #: src/pages/admin/AdminOps.tsx:679
 msgid "Recovery completed after a fresh provider reconciliation."
@@ -10409,7 +10409,7 @@ msgstr "请重试加载公共通知横幅。"
 
 #: src/pages/admin/AdminFeedback.tsx:412
 msgid "Retry to load submitted reports and GitHub sync state."
-msgstr "请重试加载已提交报告和 GitHub 同步状态。"
+msgstr "请重试，重新加载已提交的报告和 GitHub 同步状态。"
 
 #: src/pages/admin/AdminIncidents.tsx:124
 msgid "Retry to load the public status incidents feed."
@@ -10734,7 +10734,7 @@ msgstr "角色"
 
 #: src/pages/admin/AdminOps.tsx:211
 msgid "Rolling 1 / 7 / 30 days"
-msgstr "滚动 1 / 7 / 30 天"
+msgstr "滚动窗口：1天／7天／30天"
 
 #: src/pages/LabsEnvironment.tsx:318
 msgid "Rolling recompute limit reached"
@@ -11505,7 +11505,7 @@ msgstr "来源根据记录元数据推断"
 
 #: src/pages/ActivityDetail.tsx:314
 msgid "Source reference; not a training assessment."
-msgstr "来源参考值，不是训练评价。"
+msgstr "数据来源的参考值，并非训练评估结果。"
 
 #: src/components/trail-course-review/copy.tsx:121
 msgid "Source revision"
@@ -13199,11 +13199,11 @@ msgstr "此结构是权威内容。请编辑其步骤，而非更改扁平摘要
 
 #: src/pages/admin/AdminFeedback.tsx:84
 msgid "This submission has a legacy consent receipt, so it cannot be published. Only the original submitter can choose to submit new feedback through the current form and explicitly opt in to publication as a public GitHub issue."
-msgstr "此提交使用旧版授权凭据，因此无法发布。只有原提交者可以选择通过当前版本的反馈表单提交一份新的反馈，并明确同意将其发布为公开的 GitHub Issue。"
+msgstr "这条反馈使用旧版授权凭据，无法发布。只有原提交者可以选择通过当前反馈表单重新提交反馈，并明确同意将其发布为公开的 GitHub Issue。"
 
 #: src/pages/admin/AdminFeedback.tsx:98
 msgid "This submission has an invalid consent receipt, so it cannot be published. Only the original submitter can choose to submit new feedback through the current form and explicitly opt in to publication as a public GitHub issue."
-msgstr "此提交的授权凭据无效，因此无法发布。只有原提交者可以选择通过当前版本的反馈表单提交一份新的反馈，并明确同意将其发布为公开的 GitHub Issue。"
+msgstr "这条反馈的授权凭据无效，无法发布。只有原提交者可以选择通过当前反馈表单重新提交反馈，并明确同意将其发布为公开的 GitHub Issue。"
 
 #: src/components/trail-course-review/copy.tsx:391
 msgid "This Trail policy is not active."
@@ -13923,7 +13923,7 @@ msgstr "采纳到 Praxys"
 #: src/pages/Login.tsx:497
 #: src/pages/Login.tsx:526
 msgid "Use it"
-msgstr "使用它"
+msgstr "使用邀请码"
 
 #: src/components/MobileApp.tsx:120
 msgid "Use Praxys on the go with the WeChat Mini Program"
